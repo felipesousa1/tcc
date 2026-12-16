@@ -10,7 +10,7 @@ A percussão ocupa um lugar central na cultura brasileira, e grupos como bateria
 
 ## Documentos
 
-* [📄 Proposta (PDF)](proposta.pdf)
+* [📄 Proposta inicial (PDF)](proposta.pdf)
 * [📘 Monografia (PDF)](monografia.pdf)
 
 ## Projeto
