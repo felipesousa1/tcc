@@ -1,6 +1,6 @@
 remote_theme: pages-themes/minimal@v0.2.0
 title: EasyGroove
-description: "TCC MAC0500 (IME-USP): Plataforma Web Interativa para Notação, Arranjo e Ensino de Percussão de Ritmos Brasileiros."
+description: "Plataforma Web Interativa para Notação, Arranjo e Ensino de Percussão de Ritmos Brasileiros."
 show_downloads: false
 google_analytics:
 # As linhas abaixo "limpam" os links automáticos do GitHub
